@@ -3,7 +3,7 @@
 // ?seed=N plus ?shot=encounter|quest|return|end for the screenshot scenes.
 
 import { newGame } from './world.js';
-import { move, choose, rest, wait } from './combat.js';
+import { move, choose, rest, wait, buildCairn } from './combat.js';
 import { draw } from './render.js';
 import { bindKeys } from './input.js';
 import { stageShot } from './shots.js';
@@ -33,5 +33,6 @@ bindKeys({
     else rest(game);
     frame();
   },
+  buildCairn: () => { buildCairn(game); frame(); },
   newSeed: () => { game = newGame(Math.floor(Math.random() * 90000) + 1); frame(); },
 });
