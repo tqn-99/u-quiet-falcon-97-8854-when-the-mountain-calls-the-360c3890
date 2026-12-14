@@ -2,11 +2,13 @@
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. The game handed in here is When the Mountain
-// Calls, an original seeded ASCII roguelike: one @ crosses nine connected regions on keyboard
-// turns, settles the seed's one quest (relic, curse or beast) by its true clue, lets the gear it
-// found decide which road past the danger it takes, and comes home through a pass that changed
-// behind it. Ordinary beasts telegraph their blows a turn ahead — read the intent, spend the gear.
+// judge reads, with the vendored make.fun library. The game handed in here is MOVE THE GROUND
+// (When the Mountain Calls), an original seeded ASCII roguelike: one @ crosses nine connected
+// regions and 54 named sites on keyboard turns, settles the seed's one quest by its true clue,
+// drafts gear fittings at cairns (36 gear builds), and comes home through a pass changed by six
+// of fifteen return mutations. Ordinary beasts telegraph this turn and next (36 foe minds); six
+// priced answers — strike, sidestep, brace, shove into terrain, spend gear, yield ground — and
+// none is free. Every blow moves the ground; every price changes the way home.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
